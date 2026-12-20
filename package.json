@@ -2,7 +2,6 @@
   "name": "hotzone",
   "version": "1.0.0",
   "description": "Loja +18 com pagamento Pix (Bunni Pay) e Supabase",
-  "main": "server.js",
   "scripts": { "start": "node server.js" },
   "engines": { "node": ">=18" }
 }
