@@ -1,0 +1,18 @@
+HOTZONE — loja de conteúdo +18 (Pix Bunni Pay + Supabase) — pronto para a Vercel
+
+FLUXO: portão +18 -> escolhe o pacote -> cadastro (só nome + e-mail + confirmar 18 anos) -> Pix -> pagou, o link de entrega aparece na hora.
+Sem cadastro não dá para gerar Pix (o servidor também bloqueia, não só a tela).
+
+SUPABASE: SQL Editor > cole TODO o supabase.sql > Run. Pode rodar de novo (ele também adapta a tabela antiga de clientes do açaí).
+  Clientes ficam em Table Editor > clientes; pedidos em pedidos (status 'pago' quando o Pix cai).
+
+VARIÁVEIS (.env no PC / Environment Variables na Vercel)
+  BUNNI_API_KEY, SUPABASE_URL, SUPABASE_SECRET_KEY  (as mesmas de antes)
+  ENTREGA_STARTER, ENTREGA_PREMIUM, ENTREGA_VIP     (o link que o cliente recebe depois de pagar; fica só aqui, nunca no código)
+
+PACOTES (nome, preço, descrição): lib/core.js, no bloco PRODUTOS. O site lê de lá, não precisa mudar mais nada.
+CAPAS: coloque public/images/starter.jpg, premium.jpg e vip.jpg. Aparecem desfocadas como prévia (sem a imagem, fica o gradiente).
+NOME DA LOJA: procure "HOTZONE" em public/index.html e troque.
+
+TESTAR NO PC: copie .env.example para .env, preencha, rode  node server.js  e abra http://localhost:3000
+PUBLICAR: git add . / git commit / git push (a Vercel publica sozinha). Depois abra /api/saude: "bunni":"ok" e "supabase":"ok".

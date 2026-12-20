@@ -1,0 +1,76 @@
+:root{--preto:#000;--vermelho:#8b0000;--txt:#f2f2f2;--mudo:#b8a8a8;--linha:#3a1414;--card:#120404;--botao:#c0171f}
+*{box-sizing:border-box;margin:0}
+body{background:linear-gradient(to bottom,var(--preto),var(--vermelho));background-attachment:fixed;color:var(--txt);font:16px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-weight:700;line-height:1.2}
+[hidden]{display:none!important}
+a{color:inherit}
+.topo{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 6vw;border-bottom:1px solid var(--linha)}
+.logo{font-weight:700;font-size:1.2rem;text-decoration:none;letter-spacing:.5px}
+nav{display:flex;align-items:center;gap:18px}nav a{color:var(--mudo);text-decoration:none}nav a:hover{color:#fff}
+.area-conta{display:flex;align-items:center;gap:12px}
+.link{background:none;border:0;color:var(--mudo);font:inherit;cursor:pointer;text-decoration:underline;padding:0}.link:hover{color:#fff}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 1rem Inter,sans-serif;color:#fff;background:var(--botao);padding:12px 22px;border-radius:6px;text-decoration:none;width:auto}
+.btn:hover{background:#a01218}.btn:disabled{opacity:.6;cursor:wait}
+.btn-p{padding:8px 16px;font-size:.9rem}
+.btn-sec{background:transparent;border:1px solid var(--txt)}.btn-sec:hover{background:#ffffff14}
+.hero{padding:56px 6vw 24px;max-width:760px}
+.hero h1{font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:12px}
+.sub{color:var(--mudo);margin-bottom:0}
+main,footer{max-width:1040px;margin:auto;padding:28px 6vw}
+#pacotes h2{font-size:1.4rem;margin-bottom:20px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.cartao{background:var(--card);border:1px solid var(--linha);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.cartao.destaque{border-color:var(--txt)}
+.capa{position:relative;aspect-ratio:4/3;background:#1e0606;display:grid;place-items:center;overflow:hidden;color:var(--mudo);font-size:.85rem}
+.capa img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(14px);transform:scale(1.1)}
+.capa .cadeado{position:relative;background:#000b;padding:4px 10px;border-radius:4px}
+.faixa{position:absolute;top:10px;left:10px;background:var(--txt);color:#000;font-size:.72rem;font-weight:700;padding:3px 8px;border-radius:4px}
+.cartao-corpo{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cartao-corpo p{color:var(--mudo);flex:1}
+.preco{font-weight:700;font-size:1.5rem}
+.cartao .btn{width:100%;text-align:center;margin-top:6px}
+.conta,.produto{display:grid;grid-template-columns:1fr 1.2fr;gap:24px;align-items:start;padding-top:12px}
+.conta-lateral,.conta-form,.produto-capa,.produto-info{background:var(--card);border:1px solid var(--linha);border-radius:8px;padding:24px}
+.conta-lateral h2,.conta-form h2,.produto-info h2{font-size:1.3rem;margin-bottom:10px}
+.conta-lateral ul{padding-left:20px;color:var(--mudo);display:grid;gap:6px;margin-top:12px}
+.pedindo{border:1px solid var(--linha);border-radius:6px;padding:12px;display:grid;gap:2px}
+.conta-form>p{color:var(--mudo);margin-bottom:12px}
+.form{display:grid;gap:14px}.campo{display:grid;gap:6px}.campo label{font-size:.9rem;color:var(--mudo)}
+.campo input{background:#000;border:1px solid var(--linha);color:#fff;border-radius:6px;padding:11px 12px;font:inherit}
+.campo input:focus{outline:1px solid var(--txt)}
+.check{display:flex;gap:10px;align-items:flex-start;color:var(--mudo);font-size:.92rem}.check input{margin-top:4px;width:16px;height:16px}
+.msg{padding:10px 12px;border-radius:6px}.msg.erro{border:1px solid #c0171f;color:#ffb3b3}.msg.ok{border:1px solid #3c9c5a;color:#b6f0c4}
+.troca{margin-top:12px;color:var(--mudo)}
+.voltar{background:none;border:0;color:var(--mudo);font:inherit;cursor:pointer;padding:6px 0;margin-top:12px}.voltar:hover{color:#fff}
+.produto-capa{padding:0;overflow:hidden}.produto-capa .capa{aspect-ratio:1}
+.produto-info>*+*{margin-top:10px}.produto-desc{color:var(--mudo)}
+.pagamento{border-top:1px solid var(--linha);padding-top:16px}.pagamento h3{margin-bottom:6px;font-size:1.05rem}.pagamento p{color:var(--mudo);margin-bottom:10px}
+.pix-resultado{display:grid;gap:10px;justify-items:center;margin-top:12px}.pix-resultado img{width:200px;max-width:100%;background:#fff;padding:8px;border-radius:6px}
+.pix-resultado textarea{width:100%;height:80px;background:#000;color:#fff;border:1px solid var(--linha);border-radius:6px;padding:8px;font:.8rem monospace}
+.pix-situacao{color:var(--mudo)}
+.liberado{display:grid;gap:10px;margin-top:6px}
+footer{text-align:center;color:var(--mudo);font-size:.85rem;border-top:1px solid var(--linha);margin-top:32px}
+.gate{position:fixed;inset:0;z-index:100;background:#000e;display:grid;place-items:center;padding:20px}
+.gate-box{background:#120404;border:1px solid var(--linha);border-radius:8px;padding:30px;max-width:400px;text-align:center;display:grid;gap:12px}
+.gate-18{font-weight:700;font-size:2.4rem}
+.gate-box p{color:var(--mudo)}.gate-nao{color:var(--mudo);font-size:.9rem}
+@media(max-width:760px){.conta,.produto{grid-template-columns:1fr}nav a{display:none}}
+
+/* meio-termo: um pouco mais de presença, sem brilho */
+.logo{font-size:1.4rem;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+.hero{padding:72px 6vw 36px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.4rem);font-weight:800;letter-spacing:-.5px;text-transform:uppercase}
+.sub{font-size:1.1rem;max-width:520px}
+.hero .btn{margin-top:22px;padding:14px 28px;font-weight:700;letter-spacing:.3px}
+#pacotes h2{font-size:1.1rem;text-transform:uppercase;letter-spacing:2px;color:var(--mudo);font-weight:700}
+.cartao{transition:border-color .2s,transform .2s}
+.cartao:hover{border-color:#6a2020;transform:translateY(-3px)}
+.cartao.destaque{border:1px solid var(--botao)}
+.cartao-corpo h3{font-size:1.2rem;font-weight:700}
+.preco{font-size:1.7rem;font-weight:800;color:#fff}
+.capa{background:linear-gradient(160deg,#2a0808,#0d0202)}
+.faixa{background:var(--botao);color:#fff}
+.btn{box-shadow:0 4px 14px #c0171f40}
+
+/* imagens dos cards: n1.png, n2.png, n3.png em public/images/ */
+.capa img{filter:none;transform:none}

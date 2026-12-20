@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>packzin Da Laura — Conteúdo exclusivo </title>
+  <meta name="description" content="Conteúdo exclusivo para maiores de 18 anos. Cadastro rápido, pague no Pix e receba acesso na hora.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div id="gate18" class="gate" role="dialog" aria-modal="true" aria-labelledby="g-t" hidden>
+    <div class="gate-box">
+      <div class="gate-18">+18</div>
+      <h2 id="g-t">Conteúdo para maiores de 18 anos</h2>
+      <p>Este site contém material adulto. Ao entrar, você declara ter 18 anos ou mais.</p>
+      <button class="btn" id="gate-sim" type="button">Tenho 18 anos ou mais</button>
+      <a class="gate-nao" href="https://www.google.com">Sou menor de 18 — sair</a>
+    </div>
+  </div>
+
+  <header class="topo">
+    <a class="logo" href="#" id="logo">packzin Da Laura</a>
+    <nav aria-label="Principal">
+      <a href="#pacotes" id="nav-pacotes">Pacotes</a>
+      <span id="area-conta" class="area-conta"></span>
+    </nav>
+  </header>
+
+  <div id="vista-inicio">
+    <section class="hero">
+      <h1>venha me ver mais de perto amor</h1>
+      <p class="sub">faça seu cadastro e receba o acesso na hora.</p>
+      <a class="btn" href="#pacotes">Ver os pacotes</a>
+    </section>
+    <main>
+      <section id="pacotes" aria-labelledby="t-pacotes">
+        <h2 id="t-pacotes">Pacotes</h2>
+        <div id="lista-pacotes" class="grade"></div>
+      </section>
+    </main>
+  </div>
+
+  <main id="vista-conta" hidden></main>
+  <main id="vista-produto" hidden></main>
+
+  <footer>
+    <p><strong>packzin Da Laura</strong> · o seu amor.</p>
+    <p>Pagamento seguro via Pix. A cobrança aparece como “Compra digital”.</p>
+  </footer>
+</body>
+</html>
